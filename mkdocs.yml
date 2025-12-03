@@ -1,0 +1,23 @@
+site_name: CAMUSCHEN S.L
+site_description: Tienda de ropa upcycling ecologica
+site_author: Blai Camús Garcia y Rende Chen Xu
+
+nav:
+  - Inicio: index.md
+  - Catalogo y progreso creativo:
+    - Catalogo: seccion1/subseccion1_1.md
+    - Proceso de upcycling: seccion1/subseccion1_2.md
+  - Valores y contacto: seccion2.md
+
+theme:
+  name: material
+  logo: img/logo.png
+  favicon: img/logo.png
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - footnotes
+  - def_list
